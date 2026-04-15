@@ -1,0 +1,16 @@
+venv/
+output/
+data/olist/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+01_first_spark.py
+02_reading_csv.py
+03_aggregations.py
+04_joins.py
+05_spark_sql.py
+06_window_functions.py
+07_writing_output.py
+data/orders.csv
+data/products.csv
